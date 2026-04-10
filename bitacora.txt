@@ -1,0 +1,22 @@
+Fecha: 2026-04-10
+Que se trabajo hoy:
+- Se creo la estructura base del proyecto en Java para el Sistema de Gestion de Aduanas.
+- Se implementaron desde cero las clases de nodos, BST, AVL, logica del sistema y menu de consola.
+- Se agregaron los archivos de prueba solicitados por la evaluacion.
+- Se renombraron clases y variables para que el codigo quedara mas natural y consistente en espanol.
+
+Que inteligencia artificial se utilizo:
+- Codex
+
+Que prompt se hizo:
+- "Construye una base de proyecto en Java para un sistema de aduanas con AVL para historico y BST para urgentes, sin usar estructuras predefinidas como base."
+
+Que respondio la IA:
+- Propuso una implementacion inicial con clases separadas para nodos, arbol AVL, arbol BST, sistema de aduanas, menu principal y archivos de prueba.
+
+Como se adapto esa respuesta al proyecto:
+- Se organizo el codigo en archivos Java simples, con nombres claros y mensajes de consola orientados a la defensa del proyecto.
+- Se conservaron las restricciones del enunciado: insercion/actualizacion en AVL, eliminacion solo en BST, reporte de saltos y alerta de saturacion.
+
+Que problemas se encontraron:
+- Se definio una interpretacion practica para el estado urgente: el registro historico permanece en AVL y el estado urgente cambia cuando se elimina o despacha desde el BST.
